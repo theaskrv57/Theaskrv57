@@ -1,4 +1,4 @@
-# Sahil Asgarov
+# Sahil Askarov
 
 Cybersecurity enthusiast with a strong foundation in software engineering, Linux systems, and web application security.
 
@@ -15,14 +15,14 @@ My technical journey began with programming fundamentals and progressively advan
 
 ## Technical Progression
 
-### 🐚 Linux & Shell Foundations
+###  Linux & Shell Foundations
 - File system navigation and manipulation
 - Permissions & access control (chmod, chown)
 - SUID / SGID concepts
 - Process management & signals
 - Input/output redirections and piping
 
-### 🖥️ System & Infrastructure Security
+###  System & Infrastructure Security
 - Linux privilege management
 - Mandatory Access Control (SELinux)
 - Firewall configuration (iptables)
@@ -30,14 +30,14 @@ My technical journey began with programming fundamentals and progressively advan
 - Secure web infrastructure design
 - Docker containerization
 
-### 🌐 Network & Reconnaissance
+###  Network & Reconnaissance
 - Passive reconnaissance (WHOIS, DNS, subdomain enumeration)
 - Active reconnaissance & service enumeration
 - Nmap host discovery techniques
 - Packet-level analysis using Wireshark
 - Protocol behavior inspection (TCP/UDP/ICMP/ARP)
 
-### 🔍 Web Application Security
+###  Web Application Security
 - OWASP Top 10 analysis
 - SQL & NoSQL Injection (lab environments)
 - Cross-Site Scripting (XSS)
@@ -45,7 +45,7 @@ My technical journey began with programming fundamentals and progressively advan
 - Remote Code Execution (controlled labs)
 - Manual testing using Burp Suite
 
-⚠️ All security testing activities were conducted in intentionally vulnerable lab environments for educational purposes.
+ All security testing activities were conducted in intentionally vulnerable lab environments for educational purposes.
 
 ---
 
